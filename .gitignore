@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+demo_video/*.webm
+demo_video/*.mp4
+demo_video/*.png
+.idea/
+.vscode/

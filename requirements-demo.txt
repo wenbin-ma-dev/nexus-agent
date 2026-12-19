@@ -1,0 +1,2 @@
+playwright>=1.45.0
+opencv-python>=4.10.0
