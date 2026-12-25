@@ -9,4 +9,5 @@ demo_video/*.webm
 demo_video/*.mp4
 demo_video/*.png
 .idea/
-.vscode/OPTIMIZATION_PROMPT.md
+.vscode/
+OPTIMIZATION_PROMPT.md
